@@ -67,9 +67,9 @@ Si te falta espacio, vacía la Papelera y Descargas, desinstala lo que no uses y
 3. **Mac:** abre el archivo y arrastra Claude a **Aplicaciones**.
 4. Abre Claude e inicia sesión con tu correo de trabajo.
 
-### Instala Claude Code
+### Instala Claude Code desde la terminal
 
-La terminal es una ventana donde pegas una instrucción y la laptop la ejecuta.
+La terminal **ya viene en tu laptop**, no tienes que instalarla. Es una ventana donde pegas una instrucción y la laptop la ejecuta.
 
 #### Mac
 
@@ -80,7 +80,7 @@ La terminal es una ventana donde pegas una instrucción y la laptop la ejecuta.
 curl -fsSL https://claude.ai/install.sh | bash
 ```
 
-3. Espera el mensaje final.
+3. Espera sin cerrar: no muestra avance mientras descarga. Termina al decir `Claude Code successfully installed!`
 4. Cierra Terminal, ábrela otra vez y comprueba:
 
 ```bash
@@ -95,14 +95,14 @@ echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc; source ~/.zshrc
 
 #### Windows
 
-1. Presiona la tecla Windows, escribe **PowerShell** y presiona Enter.
+1. Presiona la tecla Windows, escribe **PowerShell** y presiona Enter. Elige la opción sin «(x86)». La línea debe empezar con `PS`.
 2. Pega esta línea con Ctrl + V y presiona Enter:
 
 ```powershell
 irm https://claude.ai/install.ps1 | iex
 ```
 
-3. Espera el mensaje final.
+3. Espera sin cerrar: no muestra avance mientras descarga. Termina al decir `Claude Code successfully installed!`
 4. Cierra PowerShell, ábrelo otra vez y comprueba:
 
 ```powershell
@@ -110,10 +110,28 @@ claude --version
 ```
 
 **Si dice que `irm` no se reconoce,** abriste Símbolo del sistema: cierra y abre PowerShell.
-**Si dice que `claude` no se reconoce,** cierra PowerShell, ábrelo otra vez y prueba de nuevo.
-**Git es opcional.** Instálalo solo si te lo piden: [git-scm.com/downloads/win](https://git-scm.com/downloads/win).
+**Si dice que `claude` no se reconoce,** cierra PowerShell, ábrelo otra vez y prueba de nuevo. Si sigue, pega estas dos líneas, una por una, y ábrelo otra vez:
+
+```powershell
+$currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')
+[Environment]::SetEnvironmentVariable('PATH', "$currentPath;$env:USERPROFILE\.local\bin", 'User')
+```
+
+**Si dice `Could not create SSL/TLS secure channel`,** pega esta línea y vuelve a instalar:
+
+```powershell
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+```
+
+**Git es opcional, pero Anthropic lo recomienda en Windows:** [git-scm.com/downloads/win](https://git-scm.com/downloads/win). Acepta con Next en todas las pantallas.
 
 **Listo cuando:** sale un número de versión. Si pide iniciar sesión o un plan, detente: lo hacemos en la reunión.
+
+**Videos y guías:**
+
+- Mac: [Gian Raineri](https://www.youtube.com/watch?v=1c_uBkIxNBw&t=47s), de 0:47 a 1:45. Detente cuando pida el login.
+- Windows: [TrainingIT](https://www.youtube.com/watch?v=nKyAyBq-nB4), de 0:00 a 1:20. Copia el comando; no hace falta abrir como administrador.
+- Guías oficiales: [terminal](https://code.claude.com/docs/es/terminal-guide) y [solución de problemas](https://code.claude.com/docs/es/troubleshoot-install).
 
 ---
 
@@ -153,4 +171,6 @@ Trae laptop, celular, cargadores y las contraseñas de tus cuentas. No hagas est
 - [ ] Cuenta de GitHub creada
 - [ ] 30 GB libres en la laptop
 - [ ] App de Claude instalada y con sesión
+- [ ] Sé abrir la terminal y pegar un comando
 - [ ] `claude --version` muestra un número
+- [ ] El comando de revisión sale todo bien
