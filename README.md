@@ -1,18 +1,18 @@
-# Prepara tu celular y tu laptop para trabajar con Claude
+# Capacitación · Pasos previos
 
-Sigue los pasos en orden, antes de la reunión. En la reunión conectamos tu WhatsApp y tu correo a Claude.
+Lo que debes instalar y tener listo antes de la reunión. Sigue los pasos en orden. Instala siempre la **última versión**.
 
 Si te trabas, envía al grupo de tu equipo el paso en el que estás, si usas Mac o Windows y una captura del error.
 **Nunca envíes contraseñas ni códigos por chat.**
 
 ---
 
-## Paso 1 · Instala WhatsApp Business en tu celular
+## Paso 1 · Instala la última versión de WhatsApp Business
 
-Separa tus conversaciones de trabajo de tu WhatsApp personal.
+Es una app distinta al WhatsApp normal. Busca el nombre exacto **WhatsApp Business**.
 
 1. Abre la tienda de tu celular: [Android](https://play.google.com/store/apps/details?id=com.whatsapp.w4b) o [iPhone](https://apps.apple.com/pe/app/whatsapp-business/id1386412985).
-2. Toca **Instalar**. Si ya la tienes y dice **Actualizar**, toca Actualizar.
+2. Toca **Instalar**. Si dice **Actualizar**, toca Actualizar. Si dice **Abrir**, ya tienes la última versión.
 3. Ábrela, acepta las condiciones y escribe tu **número de trabajo**.
 4. Escribe el **código de 6 dígitos** que te llega por SMS.
 5. Como nombre pon tu nombre y el de tu empresa.
@@ -24,17 +24,7 @@ Separa tus conversaciones de trabajo de tu WhatsApp personal.
 
 ## Paso 2 · Tus cuentas
 
-Usa tu correo de trabajo en todas.
-
-### Correo
-
-1. Abre [outlook.office.com](https://outlook.office.com).
-2. Escribe tu correo completo y haz clic en **Siguiente**.
-3. Escribe tu contraseña. Si aparece otra pantalla de inicio de sesión, usa los mismos datos.
-4. Si te pide un código de verificación, complétalo.
-5. Cuando pregunte si quieres mantener la sesión iniciada, elige **Sí**.
-
-**Listo cuando:** ves tu bandeja de entrada.
+Usa tu correo de trabajo en ambas. Ten abierto ese correo: ahí llegan los códigos.
 
 ### Claude
 
@@ -53,6 +43,7 @@ Usa tu correo de trabajo en todas.
 3. Elige un usuario y tu país.
 4. Haz clic en **Create account** y resuelve la verificación que aparece.
 5. Copia el código que llega a tu correo. Si te ofrece planes, elige **Free**.
+6. **Guarda tu usuario, correo y contraseña** en un lugar seguro. Los usaremos en la reunión.
 
 **Listo cuando:** entras a GitHub y ves tu usuario arriba.
 
@@ -126,7 +117,27 @@ claude --version
 
 ---
 
-## Paso 4 · La reunión
+## Paso 4 · Revisa que todo quedó bien
+
+Este comando solo revisa: no instala ni cambia nada. Pégalo en la terminal y presiona Enter.
+
+**Mac:**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/tamibot/prepara-tu-equipo/main/revisar.sh | bash
+```
+
+**Windows (PowerShell):**
+
+```powershell
+irm https://raw.githubusercontent.com/tamibot/prepara-tu-equipo/main/revisar.ps1 | iex
+```
+
+Corrige lo que salga como faltante y vuelve a pegarlo. Cuando todo esté bien, envía una captura al grupo.
+
+---
+
+## Paso 5 · La reunión
 
 Trae laptop, celular, cargadores y las contraseñas de tus cuentas. No hagas esto antes; lo vemos uno por uno:
 
@@ -138,7 +149,6 @@ Trae laptop, celular, cargadores y las contraseñas de tus cuentas. No hagas est
 ## Revisa tu lista
 
 - [ ] WhatsApp Business con mi número de trabajo
-- [ ] Correo abierto en la laptop
 - [ ] Cuenta de Claude con correo de trabajo
 - [ ] Cuenta de GitHub creada
 - [ ] 30 GB libres en la laptop
