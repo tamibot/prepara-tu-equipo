@@ -1,0 +1,146 @@
+# Prepara tu celular y tu laptop para trabajar con Claude
+
+Sigue los pasos en orden, antes de la reunión. En la reunión conectamos tu WhatsApp y tu correo a Claude.
+
+Si te trabas, envía al grupo de tu equipo el paso en el que estás, si usas Mac o Windows y una captura del error.
+**Nunca envíes contraseñas ni códigos por chat.**
+
+---
+
+## Paso 1 · Instala WhatsApp Business en tu celular
+
+Separa tus conversaciones de trabajo de tu WhatsApp personal.
+
+1. Abre la tienda de tu celular: [Android](https://play.google.com/store/apps/details?id=com.whatsapp.w4b) o [iPhone](https://apps.apple.com/pe/app/whatsapp-business/id1386412985).
+2. Toca **Instalar**. Si ya la tienes y dice **Actualizar**, toca Actualizar.
+3. Ábrela, acepta las condiciones y escribe tu **número de trabajo**.
+4. Escribe el **código de 6 dígitos** que te llega por SMS.
+5. Como nombre pon tu nombre y el de tu empresa.
+
+**Listo cuando:** ves tus chats y tu nombre en Ajustes.
+**Si falla:** si no llega el SMS, espera y toca Llamarme.
+
+---
+
+## Paso 2 · Tus cuentas
+
+Usa tu correo de trabajo en todas.
+
+### Correo
+
+1. Abre [outlook.office.com](https://outlook.office.com).
+2. Escribe tu correo completo y haz clic en **Siguiente**.
+3. Escribe tu contraseña. Si aparece otra pantalla de inicio de sesión, usa los mismos datos.
+4. Si te pide un código de verificación, complétalo.
+5. Cuando pregunte si quieres mantener la sesión iniciada, elige **Sí**.
+
+**Listo cuando:** ves tu bandeja de entrada.
+
+### Claude
+
+1. Abre [claude.ai/login](https://claude.ai/login).
+2. Escribe tu correo de trabajo y haz clic en **Continuar con correo**. No uses tu Google personal.
+3. Abre tu correo y usa el enlace o código que te llegó.
+4. Escribe tu nombre y acepta las condiciones.
+5. Si te ofrece un plan de pago, **no compres nada**: el plan de trabajo lo vemos en la reunión.
+
+**Listo cuando:** ves la pantalla de chat con tu cuenta.
+
+### GitHub
+
+1. Abre [github.com/signup](https://github.com/signup).
+2. Escribe tu correo de trabajo y una contraseña: 15 caracteres, o 8 con un número y una minúscula.
+3. Elige un usuario y tu país.
+4. Haz clic en **Create account** y resuelve la verificación que aparece.
+5. Copia el código que llega a tu correo. Si te ofrece planes, elige **Free**.
+
+**Listo cuando:** entras a GitHub y ves tu usuario arriba.
+
+---
+
+## Paso 3 · Tu laptop
+
+### Libera 30 GB
+
+- **Windows:** Configuración › Sistema › Almacenamiento
+- **Mac:** Configuración del Sistema › General › Almacenamiento
+
+Si te falta espacio, vacía la Papelera y Descargas, desinstala lo que no uses y mueve videos a la nube o a un disco externo.
+
+**Lo mínimo:** Windows 10 versión 1809 o macOS 13, con 4 GB de RAM.
+
+### Instala Claude
+
+1. Abre [claude.com/download](https://claude.com/download) y haz clic en el botón de descarga.
+2. **Windows:** abre el instalador y, si pide permiso, elige **Sí**.
+3. **Mac:** abre el archivo y arrastra Claude a **Aplicaciones**.
+4. Abre Claude e inicia sesión con tu correo de trabajo.
+
+### Instala Claude Code
+
+La terminal es una ventana donde pegas una instrucción y la laptop la ejecuta.
+
+#### Mac
+
+1. Presiona Comando + Espacio, escribe **Terminal** y presiona Enter.
+2. Pega esta línea con Comando + V y presiona Enter:
+
+```bash
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+3. Espera el mensaje final.
+4. Cierra Terminal, ábrela otra vez y comprueba:
+
+```bash
+claude --version
+```
+
+**Si dice `command not found: claude`,** pega esta línea, presiona Enter y prueba otra vez:
+
+```bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc; source ~/.zshrc
+```
+
+#### Windows
+
+1. Presiona la tecla Windows, escribe **PowerShell** y presiona Enter.
+2. Pega esta línea con Ctrl + V y presiona Enter:
+
+```powershell
+irm https://claude.ai/install.ps1 | iex
+```
+
+3. Espera el mensaje final.
+4. Cierra PowerShell, ábrelo otra vez y comprueba:
+
+```powershell
+claude --version
+```
+
+**Si dice que `irm` no se reconoce,** abriste Símbolo del sistema: cierra y abre PowerShell.
+**Si dice que `claude` no se reconoce,** cierra PowerShell, ábrelo otra vez y prueba de nuevo.
+**Git es opcional.** Instálalo solo si te lo piden: [git-scm.com/downloads/win](https://git-scm.com/downloads/win).
+
+**Listo cuando:** sale un número de versión. Si pide iniciar sesión o un plan, detente: lo hacemos en la reunión.
+
+---
+
+## Paso 4 · La reunión
+
+Trae laptop, celular, cargadores y las contraseñas de tus cuentas. No hagas esto antes; lo vemos uno por uno:
+
+- **WhatsApp:** en WhatsApp Business, Ajustes › Dispositivos vinculados › Vincular un dispositivo, y escaneas un código QR.
+- **Correo y archivos:** en Claude, Personalizar › Conectores › Microsoft 365 › Conectar, con tu cuenta profesional.
+
+---
+
+## Revisa tu lista
+
+- [ ] WhatsApp Business con mi número de trabajo
+- [ ] Correo abierto en la laptop
+- [ ] Cuenta de Claude con correo de trabajo
+- [ ] Cuenta de GitHub creada
+- [ ] 30 GB libres en la laptop
+- [ ] App de Claude instalada y con sesión
+- [ ] `claude --version` muestra un número
